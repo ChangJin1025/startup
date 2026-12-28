@@ -343,7 +343,7 @@ legend { font-size: .8rem; letter-spacing: .1em; text-transform: uppercase; colo
 .person:nth-child(3) { background: var(--sand); transform: rotate(-1deg); }
 .person:nth-child(4) { background: var(--paper); border: 1.5px solid var(--ink); transform: rotate(2deg) translateY(1.5rem); }
 .person:hover { transform: rotate(0) translateY(-.6rem); }
-.initial { font-family: var(--serif); font-style: italic; font-size: 9rem; line-height: .8; letter-spacing: -.05em; }
+.initial { font-family: var(--serif); font-style: italic; font-size: clamp(4.5rem, 8vw, 7rem); line-height: .8; letter-spacing: -.05em; }
 .person h3 { font-size: 1.8rem; }
 .role { font-size: .75rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; margin: .2rem 0 .6rem; opacity: .75; }
 .person p:last-child { font-size: .98rem; }
